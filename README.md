@@ -1,5 +1,11 @@
 
-## Project Description
+## Submission Details
+
+- Project Name: LearnTrack
+- Language: Java
+- Storage: In-memory using ArrayList
+- Build Tool: IntelliJ IDEA
+- Submission Branch: feature/learntrack-submission
 
 Project Structure Diagram:
 
